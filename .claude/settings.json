@@ -1,0 +1,7 @@
+{
+  "skillOverrides": {
+    "pk-changelog": "on",
+    "pk-doctor": "on",
+    "pk-release": "on"
+  }
+}
